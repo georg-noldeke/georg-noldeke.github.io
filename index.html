@@ -1,3 +1,6 @@
+---
+layout: null
+---
 <!doctype html>
 <html lang="en">
   <head>
@@ -34,7 +37,7 @@
           <div class="link-row" aria-label="Profile links">
             <a href="https://scholar.google.com/citations?user=jYOeg4gAAAAJ&hl=en">Google Scholar</a>
             <a href="https://orcid.org/0000-0001-6651-9890">ORCID</a>
-            <a href="documents/cv/georg-noldeke-cv.pdf">CV</a>
+            <a href="documents/cv/georg-noldeke-cv.pdf{% if site.github.build_revision %}?v={{ site.github.build_revision }}{% endif %}">CV</a>
             <a href="https://wwz.unibas.ch/en/persons/georg-noeldeke/">University of Basel</a>
             <a href="https://ideas.repec.org/e/pno8.html">RePEc</a>
           </div>

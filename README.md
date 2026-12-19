@@ -18,7 +18,8 @@ https://georg-noldeke.github.io
 
 ## Notes
 
-- The site is plain HTML and CSS, so there is no build step.
+- GitHub Pages uses Jekyll to add the deployment's commit SHA to the CV link.
+- To update the CV, replace `documents/cv/georg-noldeke-cv.pdf`, then commit and push. The next deployment updates the link automatically.
 - The profile photograph is stored under `images/portrait/`.
 - Publication titles link to DOI pages where available.
 - Public PDFs are stored under `documents/`.
